@@ -1,0 +1,3 @@
+interface:
+  display_name: "UniAgent Release"
+  short_description: "Prepare UniAgent release branches, tags, and changelogs"
