@@ -26,7 +26,7 @@ This repository stores reusable Codex skills tracked in git for review and shari
 ### GitLab 研发流程相关
 
 - `unicagent-release`: prepare a coordinated UniAgent code release across repositories (release branches, version tags, and Lark release changelog).
-- `gitlab-mr-review`: end-to-end GitLab merge request review without an API token — isolated worktree verification, two-axis review (spec alignment + standards), severity-calibrated reporting, and posting comments back to GitLab.
+- [`code-review`](skills/code-review/SKILL.md) (formerly `gitlab-mr-review`) reviews GitLab merge requests in isolation for spec alignment and code quality, with optional browser-based comment publishing.
 
 ## Updating Skills
 
@@ -39,3 +39,5 @@ git commit -m "Add <skill-name> skill"
 ```
 
 Keep each skill in its own directory and avoid mixing unrelated changes in the same commit.
+
+To verify the `code-review` publisher, run `node --test tests/code-review/post-comment.test.js` with Playwright and Chromium installed as described in the [publisher setup](skills/code-review/references/gitlab-publishing.md).
