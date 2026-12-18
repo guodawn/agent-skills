@@ -1,3 +1,4 @@
 interface:
-  display_name: "UniAgent Release"
-  short_description: "Prepare UniAgent release branches, tags, and changelogs"
+  display_name: "UniAgent 多仓源码发布与生产构建"
+  short_description: "通过 GitLab API 跨多仓准备 UniAgent 发布分支与标签、登记飞书发布日志与置顶公告卡片，并按需通过 Jenkins API 触发生产环境 8 服务构建"
+  default_prompt: "使用 $unicagent-release 通过 GitLab API 准备 UniAgent 多仓库源码发布、更新飞书发布日志与公告卡片，并按需通过 Jenkins API 触发生产环境构建。"
