@@ -1,0 +1,4 @@
+interface:
+  display_name: "数字员工引擎发布"
+  short_description: "准备数字员工引擎的源码发布分支与版本说明、登记飞书发布日志与公告卡片，并支持按需触发 Jenkins 构建"
+  default_prompt: "使用 $unicagent-digital-employee-release 准备数字员工引擎的源码发布、登记飞书发布记录，并按需在确认后触发 Jenkins 构建。"

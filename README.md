@@ -26,6 +26,7 @@ This repository stores reusable Codex skills tracked in git for review and shari
 ### GitLab 研发流程相关
 
 - `unicagent-release`: prepare a coordinated UniAgent code release across repositories (release branches, version tags, and Lark release changelog).
+- [`unicagent-digital-employee-release`](skills/unicagent-digital-employee-release/SKILL.md): prepare a digital employee engine (`unic-ai/unicagent-digital-employee`) source release (release branch, version tag, Lark release log & pinned announcement card), with optional explicit-auth Jenkins parameterized build via API.
 - [`code-review`](skills/code-review/SKILL.md) (formerly `gitlab-mr-review`) reviews GitLab merge requests in isolation for spec alignment and code quality, with optional browser-based comment publishing.
 
 ## Updating Skills
